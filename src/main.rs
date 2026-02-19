@@ -49,6 +49,9 @@ fn main() {
     output_1 = forall(&DOMAIN, predicate_1);
     output_2 = exists(&DOMAIN, predicate_2);
 
-    println!("{}", output_1);
-    println!("{}", output_2);
+    println!("For all x, x is even or x is > 0: {}", output_1);
+    println!(
+        "There exists an x, such that x is even and x < 0: {}",
+        output_2
+    );
 }
